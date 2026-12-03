@@ -1,39 +1,39 @@
 {
  "schema": "2",
- "generated_at": "2026-12-02",
+ "generated_at": "2026-12-03",
  "note": "Dates as the providers publish them. date_certainty says how to read each: firm (already off), announced (a date the provider gave), not_earlier_than (a floor, not a promise), unannounced (no date), unknown (not confirmed by any page today). verified:false entries were not on any page when this was built.",
  "sources": {
   "OpenAI": {
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "read_on": "2026-12-02",
+   "read_on": "2026-12-03",
    "method": "parsed"
   },
   "Anthropic": {
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "read_on": "2026-12-02",
+   "read_on": "2026-12-03",
    "method": "parsed"
   },
   "Google": {
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "read_on": "2026-12-02",
+   "read_on": "2026-12-03",
    "method": "parsed"
   },
   "Vertex AI": {
    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "read_on": "2026-12-02",
+   "read_on": "2026-12-03",
    "method": "parsed"
   }
  },
  "counts": {
-  "total": 364,
-  "verified": 357,
+  "total": 366,
+  "verified": 359,
   "unverified": 7,
   "by_certainty": {
    "firm": 274,
    "unknown": 7,
-   "not_earlier_than": 37,
+   "not_earlier_than": 38,
    "announced": 2,
-   "unannounced": 44
+   "unannounced": 45
   }
  },
  "models": [
@@ -1489,7 +1489,7 @@
    "shutdown": "2025-12-09",
    "shutdown_as_published": "December 9, 2025",
    "date_certainty": "firm",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "replacement_note": "",
    "released": "April 9, 2025",
    "section": "Deprecated models",
@@ -1507,7 +1507,7 @@
    "shutdown": "2025-12-09",
    "shutdown_as_published": "December 9, 2025",
    "date_certainty": "firm",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "replacement_note": "",
    "released": "June 17, 2025",
    "section": "Deprecated models",
@@ -4050,6 +4050,24 @@
    ]
   },
   {
+   "id": "gemini-4-argon",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": "2026-12-15",
+   "shutdown_as_published": "December 15, 2026",
+   "date_certainty": "not_earlier_than",
+   "replacement": "gemini-4-carbon",
+   "replacement_note": "gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+   "released": "October 13, 2026",
+   "section": "Gemini 4 models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-4-argon",
+    "models/gemini-4-argon"
+   ]
+  },
+  {
    "id": "gemini-2.5-flash-preview-tts",
    "provider": "Google",
    "platform": "gemini-api",
@@ -4767,7 +4785,7 @@
    "shutdown": "2027-03-31",
    "shutdown_as_published": "March 31, 2027",
    "date_certainty": "not_earlier_than",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "replacement_note": "",
    "released": "December 12, 2025",
    "section": "Preview models",
@@ -5580,7 +5598,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "replacement_note": "",
    "released": "March 11, 2026",
    "section": "Preview models",
@@ -5634,7 +5652,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "",
+   "replacement": "gemini-4-live-translate",
    "replacement_note": "",
    "released": "June 2026",
    "section": "Preview models",
@@ -5760,7 +5778,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "",
+   "replacement": "gemini-4-live",
    "replacement_note": "",
    "released": "September 15, 2026",
    "section": "Live API models",
@@ -5778,7 +5796,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "",
+   "replacement": "gemini-4-live",
    "replacement_note": "",
    "released": "September 15, 2026",
    "section": "Live API models",
@@ -5787,24 +5805,6 @@
    "also_written_as": [
     "gemini/gemini-3.8-live-extended-thinking",
     "models/gemini-3.8-live-extended-thinking"
-   ]
-  },
-  {
-   "id": "gemini-4-argon",
-   "provider": "Google",
-   "platform": "gemini-api",
-   "shutdown": null,
-   "shutdown_as_published": "No shutdown date announced",
-   "date_certainty": "unannounced",
-   "replacement": "",
-   "replacement_note": "",
-   "released": "October 13, 2026",
-   "section": "Gemini 4 models",
-   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "verified": true,
-   "also_written_as": [
-    "gemini/gemini-4-argon",
-    "models/gemini-4-argon"
    ]
   },
   {
@@ -5841,6 +5841,42 @@
    "also_written_as": [
     "gemini/gemini-4-hydrogen",
     "models/gemini-4-hydrogen"
+   ]
+  },
+  {
+   "id": "gemini-4-live",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 2, 2026",
+   "section": "Live API models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-4-live",
+    "models/gemini-4-live"
+   ]
+  },
+  {
+   "id": "gemini-4-live-translate",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 2, 2026",
+   "section": "Live API models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-4-live-translate",
+    "models/gemini-4-live-translate"
    ]
   },
   {
