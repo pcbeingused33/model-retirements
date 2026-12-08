@@ -1,37 +1,37 @@
 {
  "schema": "2",
- "generated_at": "2026-12-03",
+ "generated_at": "2026-12-08",
  "note": "Dates as the providers publish them. date_certainty says how to read each: firm (already off), announced (a date the provider gave), not_earlier_than (a floor, not a promise), unannounced (no date), unknown (not confirmed by any page today). verified:false entries were not on any page when this was built.",
  "sources": {
   "OpenAI": {
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-08",
    "method": "parsed"
   },
   "Anthropic": {
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-08",
    "method": "parsed"
   },
   "Google": {
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-08",
    "method": "parsed"
   },
   "Vertex AI": {
    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "read_on": "2026-12-03",
+   "read_on": "2026-12-08",
    "method": "parsed"
   }
  },
  "counts": {
-  "total": 366,
-  "verified": 359,
+  "total": 367,
+  "verified": 360,
   "unverified": 7,
   "by_certainty": {
    "firm": 274,
    "unknown": 7,
-   "not_earlier_than": 38,
+   "not_earlier_than": 39,
    "announced": 2,
    "unannounced": 45
   }
@@ -1309,7 +1309,7 @@
    "shutdown": "2025-11-10",
    "shutdown_as_published": "November 10, 2025",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "February 6, 2025",
    "section": "Deprecated models",
@@ -1363,7 +1363,7 @@
    "shutdown": "2025-11-14",
    "shutdown_as_published": "November 14, 2025",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "May 7, 2025",
    "section": "Deprecated models",
@@ -1572,7 +1572,7 @@
    "shutdown": "2026-01-15",
    "shutdown_as_published": "January 15, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "May 7, 2025",
    "section": "Deprecated models",
@@ -1625,7 +1625,7 @@
    "shutdown": "2026-02-17",
    "shutdown_as_published": "February 17, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "June 24, 2025",
    "section": "Deprecated models",
@@ -1643,7 +1643,7 @@
    "shutdown": "2026-02-17",
    "shutdown_as_published": "February 17, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "June 24, 2025",
    "section": "Deprecated models",
@@ -2208,7 +2208,7 @@
    "shutdown": "2026-06-25",
    "shutdown_as_published": "June 25, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "February 26, 2026",
    "section": "Deprecated models",
@@ -2842,7 +2842,7 @@
    "shutdown": "2026-08-17",
    "shutdown_as_published": "August 17, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "June 24, 2025",
    "section": "Deprecated models",
@@ -2860,7 +2860,7 @@
    "shutdown": "2026-08-17",
    "shutdown_as_published": "August 17, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "June 24, 2025",
    "section": "Deprecated models",
@@ -2878,7 +2878,7 @@
    "shutdown": "2026-08-17",
    "shutdown_as_published": "August 17, 2026",
    "date_certainty": "firm",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "June 24, 2025",
    "section": "Deprecated models",
@@ -4065,6 +4065,24 @@
    "also_written_as": [
     "gemini/gemini-4-argon",
     "models/gemini-4-argon"
+   ]
+  },
+  {
+   "id": "lyria-realtime-exp",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": "2026-12-15",
+   "shutdown_as_published": "December 15, 2026",
+   "date_certainty": "not_earlier_than",
+   "replacement": "None",
+   "replacement_note": "None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.)",
+   "released": "May 20, 2025",
+   "section": "Preview models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/lyria-realtime-exp",
+    "models/lyria-realtime-exp"
    ]
   },
   {
@@ -5562,7 +5580,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "replacement_note": "",
    "released": "May 28, 2026",
    "section": "Nano Banana models",
@@ -5952,6 +5970,24 @@
    ]
   },
   {
+   "id": "gemini-nano-banana-3",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 8, 2026",
+   "section": "Nano Banana models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-nano-banana-3",
+    "models/gemini-nano-banana-3"
+   ]
+  },
+  {
    "id": "gemini-omni-1.2-flash",
    "provider": "Google",
    "platform": "gemini-api",
@@ -6075,24 +6111,6 @@
    "also_written_as": [
     "gemini/lyria-3.5",
     "models/lyria-3.5"
-   ]
-  },
-  {
-   "id": "lyria-realtime-exp",
-   "provider": "Google",
-   "platform": "gemini-api",
-   "shutdown": null,
-   "shutdown_as_published": "No shutdown date announced",
-   "date_certainty": "unannounced",
-   "replacement": "",
-   "replacement_note": "",
-   "released": "May 20, 2025",
-   "section": "Preview models",
-   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "verified": true,
-   "also_written_as": [
-    "gemini/lyria-realtime-exp",
-    "models/lyria-realtime-exp"
    ]
   },
   {
