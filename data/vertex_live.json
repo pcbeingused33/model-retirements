@@ -1,6 +1,6 @@
 {
  "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
- "read_on": "2026-12-08",
+ "read_on": "2026-12-09",
  "models": [
   {
    "id": "gemini-4-argon",
@@ -10,7 +10,7 @@
    "shutdown_as_published": "October 13, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 309,
+   "days_remaining": 308,
    "replacement": "",
    "released": "October 13, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -23,7 +23,7 @@
    "shutdown_as_published": "September 25, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 291,
+   "days_remaining": 290,
    "replacement": "",
    "released": "September 24, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -36,7 +36,7 @@
    "shutdown_as_published": "September 2, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 268,
+   "days_remaining": 267,
    "replacement": "",
    "released": "September 2, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -49,7 +49,7 @@
    "shutdown_as_published": "July 21, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 225,
+   "days_remaining": 224,
    "replacement": "",
    "released": "July 21, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -62,7 +62,7 @@
    "shutdown_as_published": "May 19, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 162,
+   "days_remaining": 161,
    "replacement": "",
    "released": "May 19, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -75,7 +75,7 @@
    "shutdown_as_published": "May 7, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 150,
+   "days_remaining": 149,
    "replacement": "",
    "released": "May 7, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -127,7 +127,7 @@
    "shutdown_as_published": "December 13, 2026",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 5,
+   "days_remaining": 4,
    "replacement": "gemini-3.8-live",
    "released": "December 12, 2025",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -140,7 +140,7 @@
    "shutdown_as_published": "June 28, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 202,
+   "days_remaining": 201,
    "replacement": "",
    "released": "June 23, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -153,7 +153,7 @@
    "shutdown_as_published": "May 28, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 171,
+   "days_remaining": 170,
    "replacement": "",
    "released": "May 28, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -166,7 +166,7 @@
    "shutdown_as_published": "May 28, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 171,
+   "days_remaining": 170,
    "replacement": "",
    "released": "May 28, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -179,7 +179,7 @@
    "shutdown_as_published": "March 15, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 97,
+   "days_remaining": 96,
    "replacement": "gemini-3.1-flash-lite-image",
    "released": "October 2, 2025",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -192,7 +192,7 @@
    "shutdown_as_published": "November 5, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 332,
+   "days_remaining": 331,
    "replacement": "",
    "released": "November 5, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -205,7 +205,7 @@
    "shutdown_as_published": "May 4, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 147,
+   "days_remaining": 146,
    "replacement": "gemini-omni-1.2-flash",
    "released": "November 17, 2025",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -218,7 +218,7 @@
    "shutdown_as_published": "May 4, 2027 or later",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 147,
+   "days_remaining": 146,
    "replacement": "gemini-omni-1.2-flash",
    "released": "November 17, 2025",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -231,7 +231,7 @@
    "shutdown_as_published": "No sooner than May 20, 2028",
    "date_certainty": "not_earlier_than",
    "status": "active",
-   "days_remaining": 529,
+   "days_remaining": 528,
    "replacement": "",
    "released": "May 20, 2025",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -244,7 +244,7 @@
    "shutdown_as_published": "April 1, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 114,
+   "days_remaining": 113,
    "replacement": "",
    "released": "November 18, 2024",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -257,7 +257,7 @@
    "shutdown_as_published": "April 1, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 114,
+   "days_remaining": 113,
    "replacement": "",
    "released": "May 14, 2024",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -270,7 +270,7 @@
    "shutdown_as_published": "April 1, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 114,
+   "days_remaining": 113,
    "replacement": "",
    "released": "May 14, 2024",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -283,7 +283,7 @@
    "shutdown_as_published": "April 1, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 114,
+   "days_remaining": 113,
    "replacement": "",
    "released": "February 12, 2024",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -387,7 +387,7 @@
    "shutdown_as_published": "January 28, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 51,
+   "days_remaining": 50,
    "replacement": "gemini-4-hydrogen",
    "released": "August 13, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
@@ -400,9 +400,22 @@
    "shutdown_as_published": "January 28, 2027",
    "date_certainty": "firm",
    "status": "scheduled",
-   "days_remaining": 51,
+   "days_remaining": 50,
    "replacement": "gemini-4-hydrogen",
    "released": "July 21, 2026",
+   "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
+  },
+  {
+   "id": "gemini-nano-banana-3",
+   "provider": "Vertex AI",
+   "platform": "vertex-ai",
+   "shutdown": null,
+   "shutdown_as_published": "No retirement date announced",
+   "date_certainty": "unannounced",
+   "status": "active",
+   "days_remaining": 0,
+   "replacement": "",
+   "released": "December 8, 2026",
    "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions"
   },
   {
