@@ -1,39 +1,39 @@
 {
  "schema": "2",
- "generated_at": "2026-12-09",
+ "generated_at": "2026-12-10",
  "note": "Dates as the providers publish them. date_certainty says how to read each: firm (already off), announced (a date the provider gave), not_earlier_than (a floor, not a promise), unannounced (no date), unknown (not confirmed by any page today). verified:false entries were not on any page when this was built.",
  "sources": {
   "OpenAI": {
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "read_on": "2026-12-09",
+   "read_on": "2026-12-10",
    "method": "parsed"
   },
   "Anthropic": {
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "read_on": "2026-12-09",
+   "read_on": "2026-12-10",
    "method": "parsed"
   },
   "Google": {
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "read_on": "2026-12-09",
+   "read_on": "2026-12-10",
    "method": "parsed"
   },
   "Vertex AI": {
    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "read_on": "2026-12-09",
+   "read_on": "2026-12-10",
    "method": "parsed"
   }
  },
  "counts": {
-  "total": 368,
-  "verified": 361,
+  "total": 370,
+  "verified": 363,
   "unverified": 7,
   "by_certainty": {
-   "firm": 274,
+   "firm": 275,
    "unknown": 7,
-   "not_earlier_than": 39,
+   "not_earlier_than": 38,
    "announced": 2,
-   "unannounced": 46
+   "unannounced": 48
   }
  },
  "models": [
@@ -3815,13 +3815,13 @@
    "id": "gemini-omni-1.1-flash",
    "provider": "Google",
    "platform": "gemini-api",
-   "shutdown": "2026-12-03",
-   "shutdown_as_published": "December 3, 2026",
-   "date_certainty": "not_earlier_than",
+   "shutdown": "2026-12-10",
+   "shutdown_as_published": "December 10, 2026",
+   "date_certainty": "firm",
    "replacement": "gemini-omni-1.2-flash",
-   "replacement_note": "gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is",
+   "replacement_note": "gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in",
    "released": "August 27, 2026",
-   "section": "Gemini Omni Flash models",
+   "section": "Deprecated models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -5688,7 +5688,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "",
+   "replacement": "gemini-transcribe-1",
    "replacement_note": "",
    "released": "August 2026",
    "section": "Audio models",
@@ -5706,7 +5706,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "",
+   "replacement": "gemini-transcribe-live-1",
    "replacement_note": "",
    "released": "August 2026",
    "section": "Live API models",
@@ -6039,6 +6039,42 @@
    "also_written_as": [
     "gemini/gemini-robotics-er-2-streaming-preview",
     "models/gemini-robotics-er-2-streaming-preview"
+   ]
+  },
+  {
+   "id": "gemini-transcribe-1",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 10, 2026",
+   "section": "Audio models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-transcribe-1",
+    "models/gemini-transcribe-1"
+   ]
+  },
+  {
+   "id": "gemini-transcribe-live-1",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 10, 2026",
+   "section": "Live API models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-transcribe-live-1",
+    "models/gemini-transcribe-live-1"
    ]
   },
   {

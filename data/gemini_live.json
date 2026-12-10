@@ -1,6 +1,6 @@
 {
  "source": "https://ai.google.dev/gemini-api/docs/deprecations",
- "read_on": "2026-12-09",
+ "read_on": "2026-12-10",
  "models": [
   {
    "id": "gemini-4-live",
@@ -528,6 +528,21 @@
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   {
+   "id": "gemini-transcribe-live-1",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "status": "active",
+   "days_remaining": 0,
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 10, 2026",
+   "section": "Live API models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  {
    "id": "gemini-4-live",
    "provider": "Google",
    "platform": "gemini-api",
@@ -596,7 +611,7 @@
    "date_certainty": "unannounced",
    "status": "active",
    "days_remaining": 0,
-   "replacement": "",
+   "replacement": "gemini-transcribe-live-1",
    "replacement_note": "",
    "released": "August 2026",
    "section": "Live API models",
@@ -678,7 +693,7 @@
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   {
-   "id": "gemini-3.5-transcribe",
+   "id": "gemini-transcribe-1",
    "provider": "Google",
    "platform": "gemini-api",
    "shutdown": null,
@@ -687,6 +702,21 @@
    "status": "active",
    "days_remaining": 0,
    "replacement": "",
+   "replacement_note": "",
+   "released": "December 10, 2026",
+   "section": "Audio models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations"
+  },
+  {
+   "id": "gemini-3.5-transcribe",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "status": "active",
+   "days_remaining": 0,
+   "replacement": "gemini-transcribe-1",
    "replacement_note": "",
    "released": "August 2026",
    "section": "Audio models",
@@ -1221,15 +1251,15 @@
    "id": "gemini-omni-1.1-flash",
    "provider": "Google",
    "platform": "gemini-api",
-   "shutdown": "2026-12-03",
-   "shutdown_as_published": "December 3, 2026",
-   "date_certainty": "not_earlier_than",
-   "status": "active",
+   "shutdown": "2026-12-10",
+   "shutdown_as_published": "December 10, 2026",
+   "date_certainty": "firm",
+   "status": "retired",
    "days_remaining": 0,
    "replacement": "gemini-omni-1.2-flash",
-   "replacement_note": "gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is",
+   "replacement_note": "gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in",
    "released": "August 27, 2026",
-   "section": "Gemini Omni Flash models",
+   "section": "Deprecated models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations"
   },
   {
