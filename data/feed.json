@@ -1,37 +1,37 @@
 {
  "schema": "2",
- "generated_at": "2026-12-10",
+ "generated_at": "2026-12-12",
  "note": "Dates as the providers publish them. date_certainty says how to read each: firm (already off), announced (a date the provider gave), not_earlier_than (a floor, not a promise), unannounced (no date), unknown (not confirmed by any page today). verified:false entries were not on any page when this was built.",
  "sources": {
   "OpenAI": {
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "read_on": "2026-12-10",
+   "read_on": "2026-12-12",
    "method": "parsed"
   },
   "Anthropic": {
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "read_on": "2026-12-10",
+   "read_on": "2026-12-12",
    "method": "parsed"
   },
   "Google": {
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "read_on": "2026-12-10",
+   "read_on": "2026-12-12",
    "method": "parsed"
   },
   "Vertex AI": {
    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "read_on": "2026-12-10",
+   "read_on": "2026-12-12",
    "method": "parsed"
   }
  },
  "counts": {
-  "total": 370,
-  "verified": 363,
+  "total": 371,
+  "verified": 364,
   "unverified": 7,
   "by_certainty": {
    "firm": 275,
    "unknown": 7,
-   "not_earlier_than": 38,
+   "not_earlier_than": 39,
    "announced": 2,
    "unannounced": 48
   }
@@ -5413,6 +5413,22 @@
    "verified": true,
    "also_written_as": [
     "anthropic/claude-mythos-5-2"
+   ]
+  },
+  {
+   "id": "gemini-4-live-translate",
+   "provider": "Vertex AI",
+   "platform": "vertex-ai",
+   "shutdown": "2027-12-02",
+   "shutdown_as_published": "December 2, 2027 or later",
+   "date_certainty": "not_earlier_than",
+   "replacement": "",
+   "released": "December 2, 2026",
+   "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
+   "verified": true,
+   "also_written_as": [
+    "vertex_ai/gemini-4-live-translate",
+    "publishers/google/models/gemini-4-live-translate"
    ]
   },
   {
