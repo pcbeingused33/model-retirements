@@ -1,35 +1,35 @@
 {
  "schema": "2",
- "generated_at": "2026-12-12",
+ "generated_at": "2026-12-13",
  "note": "Dates as the providers publish them. date_certainty says how to read each: firm (already off), announced (a date the provider gave), not_earlier_than (a floor, not a promise), unannounced (no date), unknown (not confirmed by any page today). verified:false entries were not on any page when this was built.",
  "sources": {
   "OpenAI": {
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "read_on": "2026-12-12",
+   "read_on": "2026-12-13",
    "method": "parsed"
   },
   "Anthropic": {
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "read_on": "2026-12-12",
+   "read_on": "2026-12-13",
    "method": "parsed"
   },
   "Google": {
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "read_on": "2026-12-12",
+   "read_on": "2026-12-13",
    "method": "parsed"
   },
   "Vertex AI": {
    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "read_on": "2026-12-12",
+   "read_on": "2026-12-13",
    "method": "parsed"
   }
  },
  "counts": {
-  "total": 371,
-  "verified": 364,
+  "total": 375,
+  "verified": 368,
   "unverified": 7,
   "by_certainty": {
-   "firm": 275,
+   "firm": 279,
    "unknown": 7,
    "not_earlier_than": 39,
    "announced": 2,
@@ -4225,6 +4225,23 @@
    ]
   },
   {
+   "id": "gpt-4.1",
+   "provider": "OpenAI",
+   "platform": "openai-api",
+   "shutdown": "2027-01-14",
+   "shutdown_as_published": "Jan 14, 2027",
+   "date_certainty": "firm",
+   "replacement": "gpt-6-luna",
+   "announced": "2026-10-14",
+   "page_status": "Deprecated",
+   "section": "upcoming",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "openai/gpt-4.1"
+   ]
+  },
+  {
    "id": "gpt-4.1-2025-04-14",
    "provider": "OpenAI",
    "platform": "openai-api",
@@ -4242,6 +4259,23 @@
    ]
   },
   {
+   "id": "gpt-4.1-mini",
+   "provider": "OpenAI",
+   "platform": "openai-api",
+   "shutdown": "2027-01-14",
+   "shutdown_as_published": "Jan 14, 2027",
+   "date_certainty": "firm",
+   "replacement": "gpt-6-luna",
+   "announced": "2026-10-14",
+   "page_status": "Deprecated",
+   "section": "upcoming",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "openai/gpt-4.1-mini"
+   ]
+  },
+  {
    "id": "gpt-4.1-mini-2025-04-14",
    "provider": "OpenAI",
    "platform": "openai-api",
@@ -4256,6 +4290,23 @@
    "verified": true,
    "also_written_as": [
     "openai/gpt-4.1-mini-2025-04-14"
+   ]
+  },
+  {
+   "id": "gpt-4o",
+   "provider": "OpenAI",
+   "platform": "openai-api",
+   "shutdown": "2027-01-14",
+   "shutdown_as_published": "Jan 14, 2027",
+   "date_certainty": "firm",
+   "replacement": "gpt-6-luna",
+   "announced": "2026-10-14",
+   "page_status": "Deprecated",
+   "section": "upcoming",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "openai/gpt-4o"
    ]
   },
   {
@@ -4290,6 +4341,23 @@
    "verified": true,
    "also_written_as": [
     "openai/gpt-4o-2024-11-20"
+   ]
+  },
+  {
+   "id": "gpt-4o-mini",
+   "provider": "OpenAI",
+   "platform": "openai-api",
+   "shutdown": "2027-01-14",
+   "shutdown_as_published": "Jan 14, 2027",
+   "date_certainty": "firm",
+   "replacement": "gpt-6-luna",
+   "announced": "2026-10-14",
+   "page_status": "Deprecated",
+   "section": "upcoming",
+   "source": "https://developers.openai.com/api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "openai/gpt-4o-mini"
    ]
   },
   {
