@@ -1,6 +1,6 @@
 # model-retirements
 
-![rebuild](https://github.com/pcbeingused333/model-retirements/actions/workflows/rebuild.yml/badge.svg)
+![rebuild](https://github.com/pcbeingused33/model-retirements/actions/workflows/rebuild.yml/badge.svg)
 
 Work in progress. A scheduled workflow rereads the four pages every six hours and rewrites the feed
 only when something a consumer relies on changed, so `generated_at` is when the content last changed.
