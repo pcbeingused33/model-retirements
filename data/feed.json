@@ -1,39 +1,39 @@
 {
  "schema": "2",
- "generated_at": "2026-12-13",
+ "generated_at": "2026-12-21",
  "note": "Dates as the providers publish them. date_certainty says how to read each: firm (already off), announced (a date the provider gave), not_earlier_than (a floor, not a promise), unannounced (no date), unknown (not confirmed by any page today). verified:false entries were not on any page when this was built.",
  "sources": {
   "OpenAI": {
    "url": "https://developers.openai.com/api/docs/deprecations",
-   "read_on": "2026-12-13",
+   "read_on": "2026-12-21",
    "method": "parsed"
   },
   "Anthropic": {
    "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
-   "read_on": "2026-12-13",
+   "read_on": "2026-12-21",
    "method": "parsed"
   },
   "Google": {
    "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "read_on": "2026-12-13",
+   "read_on": "2026-12-21",
    "method": "parsed"
   },
   "Vertex AI": {
    "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "read_on": "2026-12-13",
+   "read_on": "2026-12-21",
    "method": "parsed"
   }
  },
  "counts": {
-  "total": 375,
-  "verified": 368,
+  "total": 383,
+  "verified": 376,
   "unverified": 7,
   "by_certainty": {
-   "firm": 279,
+   "firm": 281,
    "unknown": 7,
    "not_earlier_than": 39,
    "announced": 2,
-   "unannounced": 48
+   "unannounced": 54
   }
  },
  "models": [
@@ -3681,7 +3681,7 @@
    "platform": "claude-api",
    "shutdown": "2026-11-30",
    "date_certainty": "firm",
-   "replacement": "claude-sonnet-5-5",
+   "replacement": "claude-sonnet-5-6",
    "announced": "2026-09-30",
    "page_state": "Retired",
    "via": "alias of claude-sonnet-4-5-20250929, stated in the page's prose",
@@ -3697,7 +3697,7 @@
    "platform": "claude-api",
    "shutdown": "2026-11-30",
    "date_certainty": "firm",
-   "replacement": "claude-sonnet-5-5",
+   "replacement": "claude-sonnet-5-6",
    "announced": "2026-09-30",
    "page_state": "Retired",
    "via": "status table",
@@ -3819,7 +3819,7 @@
    "shutdown_as_published": "December 10, 2026",
    "date_certainty": "firm",
    "replacement": "gemini-omni-1.2-flash",
-   "replacement_note": "gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in",
+   "replacement_note": "gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
    "released": "August 27, 2026",
    "section": "Deprecated models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
@@ -3838,8 +3838,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3855,8 +3855,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3872,8 +3872,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.1-terra",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3889,8 +3889,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.1-terra",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3906,8 +3906,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6-luna",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3923,8 +3923,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6-luna",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3940,8 +3940,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3957,8 +3957,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3974,8 +3974,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -3991,8 +3991,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -4008,8 +4008,8 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -4025,28 +4025,12 @@
    "date_certainty": "firm",
    "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "announced": "2026-06-11",
-   "page_status": "Deprecated",
-   "section": "upcoming",
+   "page_status": "Shutdown",
+   "section": "past",
    "source": "https://developers.openai.com/api/docs/deprecations",
    "verified": true,
    "also_written_as": [
     "openai/o3-pro-2025-06-10"
-   ]
-  },
-  {
-   "id": "gemini-live-2.5-flash-native-audio",
-   "provider": "Vertex AI",
-   "platform": "vertex-ai",
-   "shutdown": "2026-12-13",
-   "shutdown_as_published": "December 13, 2026",
-   "date_certainty": "firm",
-   "replacement": "gemini-3.8-live",
-   "released": "December 12, 2025",
-   "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
-   "verified": true,
-   "also_written_as": [
-    "vertex_ai/gemini-live-2.5-flash-native-audio",
-    "publishers/google/models/gemini-live-2.5-flash-native-audio"
    ]
   },
   {
@@ -4055,11 +4039,11 @@
    "platform": "gemini-api",
    "shutdown": "2026-12-15",
    "shutdown_as_published": "December 15, 2026",
-   "date_certainty": "not_earlier_than",
+   "date_certainty": "firm",
    "replacement": "gemini-4-carbon",
-   "replacement_note": "gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+   "replacement_note": "gemini-4-carbon (gemini-4-argon is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to gemini-4-argon from existing projects automatically route to gemini-4-carbon. New projects cannot call gemini-4-argon. Use gemini-4-neon for faster responses.)",
    "released": "October 13, 2026",
-   "section": "Gemini 4 models",
+   "section": "Deprecated models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -4073,70 +4057,16 @@
    "platform": "gemini-api",
    "shutdown": "2026-12-15",
    "shutdown_as_published": "December 15, 2026",
-   "date_certainty": "not_earlier_than",
+   "date_certainty": "firm",
    "replacement": "None",
-   "replacement_note": "None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.)",
+   "replacement_note": "None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint were shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-4, lyria-3.5, and lyria-3-clip-preview.)",
    "released": "May 20, 2025",
-   "section": "Preview models",
+   "section": "Deprecated models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "verified": true,
    "also_written_as": [
     "gemini/lyria-realtime-exp",
     "models/lyria-realtime-exp"
-   ]
-  },
-  {
-   "id": "gemini-2.5-flash-preview-tts",
-   "provider": "Google",
-   "platform": "gemini-api",
-   "shutdown": "2026-12-18",
-   "shutdown_as_published": "December 18, 2026",
-   "date_certainty": "not_earlier_than",
-   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-   "replacement_note": "",
-   "released": "May 20, 2025",
-   "section": "Preview models",
-   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "verified": true,
-   "also_written_as": [
-    "gemini/gemini-2.5-flash-preview-tts",
-    "models/gemini-2.5-flash-preview-tts"
-   ]
-  },
-  {
-   "id": "gemini-2.5-pro-preview-tts",
-   "provider": "Google",
-   "platform": "gemini-api",
-   "shutdown": "2026-12-18",
-   "shutdown_as_published": "December 18, 2026",
-   "date_certainty": "not_earlier_than",
-   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-   "replacement_note": "",
-   "released": "May 20, 2025",
-   "section": "Preview models",
-   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "verified": true,
-   "also_written_as": [
-    "gemini/gemini-2.5-pro-preview-tts",
-    "models/gemini-2.5-pro-preview-tts"
-   ]
-  },
-  {
-   "id": "gemini-3.1-flash-tts-preview",
-   "provider": "Google",
-   "platform": "gemini-api",
-   "shutdown": "2026-12-18",
-   "shutdown_as_published": "December 18, 2026",
-   "date_certainty": "not_earlier_than",
-   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
-   "replacement_note": "",
-   "released": "February 26, 2026",
-   "section": "Preview models",
-   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
-   "verified": true,
-   "also_written_as": [
-    "gemini/gemini-3.1-flash-tts-preview",
-    "models/gemini-3.1-flash-tts-preview"
    ]
   },
   {
@@ -4604,7 +4534,7 @@
    "platform": "claude-api",
    "shutdown": "2027-01-22",
    "date_certainty": "announced",
-   "replacement": "claude-opus-5-5",
+   "replacement": "claude-opus-5-6 or claude-opus-5-5",
    "announced": "2026-11-23",
    "page_state": "Deprecated",
    "via": "alias of claude-opus-4-5-20251101, stated in the page's prose",
@@ -4620,7 +4550,7 @@
    "platform": "claude-api",
    "shutdown": "2027-01-22",
    "date_certainty": "announced",
-   "replacement": "claude-opus-5-5",
+   "replacement": "claude-opus-5-6 or claude-opus-5-5",
    "announced": "2026-11-23",
    "page_state": "Deprecated",
    "via": "status table",
@@ -4660,6 +4590,60 @@
    "also_written_as": [
     "vertex_ai/gemini-3.7-flash",
     "publishers/google/models/gemini-3.7-flash"
+   ]
+  },
+  {
+   "id": "gemini-2.5-flash-preview-tts",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": "2027-01-30",
+   "shutdown_as_published": "January 30, 2027",
+   "date_certainty": "not_earlier_than",
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "replacement_note": "",
+   "released": "May 20, 2025",
+   "section": "Preview models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-2.5-flash-preview-tts",
+    "models/gemini-2.5-flash-preview-tts"
+   ]
+  },
+  {
+   "id": "gemini-2.5-pro-preview-tts",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": "2027-01-30",
+   "shutdown_as_published": "January 30, 2027",
+   "date_certainty": "not_earlier_than",
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "replacement_note": "",
+   "released": "May 20, 2025",
+   "section": "Preview models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-2.5-pro-preview-tts",
+    "models/gemini-2.5-pro-preview-tts"
+   ]
+  },
+  {
+   "id": "gemini-3.1-flash-tts-preview",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": "2027-01-30",
+   "shutdown_as_published": "January 30, 2027",
+   "date_certainty": "not_earlier_than",
+   "replacement": "gemini-3.8-flash-tts or gemini-3.8-flash-lite-tts",
+   "replacement_note": "",
+   "released": "February 26, 2026",
+   "section": "Preview models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-3.1-flash-tts-preview",
+    "models/gemini-3.1-flash-tts-preview"
    ]
   },
   {
@@ -4871,15 +4855,31 @@
    "shutdown": "2027-03-31",
    "shutdown_as_published": "March 31, 2027",
    "date_certainty": "not_earlier_than",
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "replacement_note": "",
    "released": "December 12, 2025",
-   "section": "Preview models",
+   "section": "Preview and experimental models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "verified": true,
    "also_written_as": [
     "gemini/gemini-2.5-flash-native-audio-preview-12-2025",
     "models/gemini-2.5-flash-native-audio-preview-12-2025"
+   ]
+  },
+  {
+   "id": "gemini-live-2.5-flash-native-audio",
+   "provider": "Vertex AI",
+   "platform": "vertex-ai",
+   "shutdown": "2027-03-31",
+   "shutdown_as_published": "March 31, 2027",
+   "date_certainty": "firm",
+   "replacement": "gemini-3.8-live",
+   "released": "December 12, 2025",
+   "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
+   "verified": true,
+   "also_written_as": [
+    "vertex_ai/gemini-live-2.5-flash-native-audio",
+    "publishers/google/models/gemini-live-2.5-flash-native-audio"
    ]
   },
   {
@@ -5500,6 +5500,38 @@
    ]
   },
   {
+   "id": "claude-opus-5-6",
+   "provider": "Anthropic",
+   "platform": "claude-api",
+   "shutdown": "2027-12-21",
+   "date_certainty": "not_earlier_than",
+   "replacement": "",
+   "announced": null,
+   "page_state": "Active",
+   "via": "status table",
+   "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "verified": true,
+   "also_written_as": [
+    "anthropic/claude-opus-5-6"
+   ]
+  },
+  {
+   "id": "claude-sonnet-5-6",
+   "provider": "Anthropic",
+   "platform": "claude-api",
+   "shutdown": "2027-12-21",
+   "date_certainty": "not_earlier_than",
+   "replacement": "",
+   "announced": null,
+   "page_state": "Active",
+   "via": "status table",
+   "source": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "verified": true,
+   "also_written_as": [
+    "anthropic/claude-sonnet-5-6"
+   ]
+  },
+  {
    "id": "gemini-embedding-001",
    "provider": "Google",
    "platform": "gemini-api",
@@ -5700,10 +5732,10 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "replacement_note": "",
    "released": "March 11, 2026",
-   "section": "Preview models",
+   "section": "Preview and experimental models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -5757,7 +5789,7 @@
    "replacement": "gemini-4-live-translate",
    "replacement_note": "",
    "released": "June 2026",
-   "section": "Preview models",
+   "section": "Preview and experimental models",
    "source": "https://ai.google.dev/gemini-api/docs/deprecations",
    "verified": true,
    "also_written_as": [
@@ -5880,7 +5912,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "replacement_note": "",
    "released": "September 15, 2026",
    "section": "Live API models",
@@ -5898,7 +5930,7 @@
    "shutdown": null,
    "shutdown_as_published": "No shutdown date announced",
    "date_certainty": "unannounced",
-   "replacement": "gemini-4-live",
+   "replacement": "gemini-live-1",
    "replacement_note": "",
    "released": "September 15, 2026",
    "section": "Live API models",
@@ -6018,6 +6050,24 @@
    ]
   },
   {
+   "id": "gemini-decision-2",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 15, 2026",
+   "section": "Gemini Decision models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-decision-2",
+    "models/gemini-decision-2"
+   ]
+  },
+  {
    "id": "gemini-embedding-2",
    "provider": "Google",
    "platform": "gemini-api",
@@ -6033,6 +6083,60 @@
    "also_written_as": [
     "gemini/gemini-embedding-2",
     "models/gemini-embedding-2"
+   ]
+  },
+  {
+   "id": "gemini-helium",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 18, 2026",
+   "section": "Gemini 4 models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-helium",
+    "models/gemini-helium"
+   ]
+  },
+  {
+   "id": "gemini-live-1",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 16, 2026",
+   "section": "Live API models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-live-1",
+    "models/gemini-live-1"
+   ]
+  },
+  {
+   "id": "gemini-live-duplex-1",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 16, 2026",
+   "section": "Live API models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/gemini-live-duplex-1",
+    "models/gemini-live-duplex-1"
    ]
   },
   {
@@ -6234,6 +6338,24 @@
    ]
   },
   {
+   "id": "lyria-4",
+   "provider": "Google",
+   "platform": "gemini-api",
+   "shutdown": null,
+   "shutdown_as_published": "No shutdown date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "replacement_note": "",
+   "released": "December 15, 2026",
+   "section": "Lyria models",
+   "source": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "verified": true,
+   "also_written_as": [
+    "gemini/lyria-4",
+    "models/lyria-4"
+   ]
+  },
+  {
    "id": "gemini-3.8-flash-cyber",
    "provider": "Vertex AI",
    "platform": "vertex-ai",
@@ -6343,6 +6465,22 @@
    "also_written_as": [
     "vertex_ai/gemini-4-neon-cyber-permissive",
     "publishers/google/models/gemini-4-neon-cyber-permissive"
+   ]
+  },
+  {
+   "id": "gemini-helium",
+   "provider": "Vertex AI",
+   "platform": "vertex-ai",
+   "shutdown": null,
+   "shutdown_as_published": "No retirement date announced",
+   "date_certainty": "unannounced",
+   "replacement": "",
+   "released": "December 18, 2026",
+   "source": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/learn/model-versions",
+   "verified": true,
+   "also_written_as": [
+    "vertex_ai/gemini-helium",
+    "publishers/google/models/gemini-helium"
    ]
   },
   {
