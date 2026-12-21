@@ -20,6 +20,7 @@ import datetime as dt
 import json
 import re
 import sys
+from html.parser import HTMLParser
 
 SOURCE = "https://ai.google.dev/gemini-api/docs/deprecations"
 DATE = re.compile(r"^([A-Z][a-z]+)\s+(\d{1,2}),\s+(\d{4})$")
@@ -49,6 +50,12 @@ def replacement_ids(cell: str) -> tuple[str, str]:
     return " or ".join(ids), (note if note != " or ".join(ids) else "")
 
 
+def model_ids(cell: str) -> list[str]:
+    """The ids in a model cell; a qualifier after an id, as in "`x` (`v1beta`)", is not one."""
+    parts = [re.sub(r"\s*\(.*\)\s*$", "", m).strip("` ") for m in re.split(r"[,\n]", cell)]
+    return [m for m in parts if m]
+
+
 def parse_date(cell: str):
     cell = cell.strip()
     if re.match(r"(?i)^no (shutdown )?date", cell) or cell == "":
@@ -59,14 +66,38 @@ def parse_date(cell: str):
     return f"{mo.group(3)}-{MONTHS[mo.group(1)]:02d}-{int(mo.group(2)):02d}", "date"
 
 
+class HtmlTable(HTMLParser):
+    """The rows of one <table>, each cell as its text with whitespace collapsed."""
+
+    def __init__(self) -> None:
+        super().__init__()
+        self.rows: list[list[str]] = []
+        self.cell: list[str] | None = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "tr":
+            self.rows.append([])
+        elif tag in ("td", "th"):
+            self.cell = []
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+    def handle_endtag(self, tag):
+        if tag in ("td", "th") and self.cell is not None and self.rows:
+            self.rows[-1].append(" ".join("".join(self.cell).split()))
+            self.cell = None
+
+
 def tables(md: str):
-    """Yield (section heading, header cells, rows) for each {% table %} block."""
+    """Yield (section heading, header cells, rows) for each {% table %} block or HTML <table>."""
     heading = ""
     lines = md.splitlines()
     i = 0
     while i < len(lines):
         line = lines[i]
-        mo = re.match(r"^#{1,4}\s+(.*?)(\s*\{%.*)?$", line)
+        mo = re.match(r"^#{1,4}\s+(.*?)(\s*\{[%#].*)?$", line)
         if mo:
             heading = mo.group(1).strip()
         if line.strip().startswith("{% table"):
@@ -85,6 +116,16 @@ def tables(md: str):
             groups = [g for g in groups if g]
             if groups:
                 yield heading, groups[0], groups[1:]
+            i = j
+        elif line.strip().startswith("<table"):
+            j = i
+            while j < len(lines) and "</table>" not in lines[j]:
+                j += 1
+            parser = HtmlTable()
+            parser.feed("\n".join(lines[i:j + 1]))
+            rows = [r for r in parser.rows if r]
+            if rows:
+                yield heading, rows[0], rows[1:]
             i = j
         i += 1
 
@@ -113,7 +154,7 @@ def main() -> int:
                 continue
             repl, note = (replacement_ids(row[i_rep])
                           if i_rep is not None and i_rep < len(row) else ("", ""))
-            for mid in [m.strip("` ") for m in re.split(r"[,\n]", row[i_id]) if m.strip("` ")]:
+            for mid in model_ids(row[i_id]):
                 # Rows in a live table carry the page's "earliest possible" dates, which stay
                 # floors even once passed. Only the "Deprecated" sections are already off.
                 certainty = ("unannounced" if kind == "unannounced"
